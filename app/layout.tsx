@@ -20,8 +20,24 @@ const octoberCrow = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Fiesta de disfraces",
-};
+  title: "El Llamado — Invitación Halloween 2025",
+  description:
+    "Una noche, un llamado. Cruza el velo entre mundos y vive una experiencia que nunca olvidarás.",
+  openGraph: {
+    title: "El Llamado — Invitación Halloween 2025",
+    description:
+      "Una noche, un llamado. Cruza el velo entre mundos y vive una experiencia que nunca olvidarás.",
+    images: ["/A_digital_graphic_design_features_text_prominently.png"],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "El Llamado — Invitación Halloween 2025",
+    description:
+      "Una noche, un llamado. Cruza el velo entre mundos y vive una experiencia que nunca olvidarás.",
+    images: ["/A_digital_graphic_design_features_text_prominently.png"],
+  },
+}
 
 export default function RootLayout({
   children,
