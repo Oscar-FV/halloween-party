@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "El Llamado — Invitación Halloween 2025",
     description:
       "Una noche, un llamado. Cruza el velo entre mundos y vive una experiencia que nunca olvidarás.",
-    images: ["/A_digital_graphic_design_features_text_prominently.png"],
+    images: ["/el-llamado.png"],
     type: "website",
   },
   twitter: {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "El Llamado — Invitación Halloween 2025",
     description:
       "Una noche, un llamado. Cruza el velo entre mundos y vive una experiencia que nunca olvidarás.",
-    images: ["/A_digital_graphic_design_features_text_prominently.png"],
+    images: ["/el-llamado.png"],
   },
 }
 
